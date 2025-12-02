@@ -1,0 +1,54 @@
+.color-picker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .color-picker_box {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease; 
+    border: 2px solid #ccc;
+  }
+  
+  .color-picker_buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .color-picker_button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .color-picker_button:hover {
+    transform: scale(1.1);  
+  }
+  
+  .color-picker_button--red {
+    background-color: red;
+    color: white;
+  }
+  
+  .color-picker_button--green {
+    background-color: green;
+    color: white;
+  }
+  
+  .color-picker_button--blue {
+    background-color: blue;
+    color: white;
+  }
+  
+  .color-picker_button:hover {
+    opacity: 0.8;
+  }
+  
